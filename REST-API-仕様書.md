@@ -6,6 +6,16 @@
 | Update | /todolists/:todoId | PATCH | 特定な TODO 更新 |
 | Destroy | /todolists/:todoId | DELETE | 特定な TODO 削除 | 
 
+## Create
+
+- Request
+
+```shell
+curl -H "Authorization: ${ID_TOKEN}" \
+-d '{"title":"fitness", "content":"back/leg"}' \
+-X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists
+```
+
 ## Index
 
 - Request
@@ -28,16 +38,6 @@ curl -H "Authorization: ${ID_TOKEN}" \
     "title": "fitness"
   }
 ]
-```
-
-## Create
-
-- Request
-
-```shell
-curl -H "Authorization: ${ID_TOKEN}" \
--d '{"title":"fitness", "content":"back/leg"}' \
--X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists
 ```
 
 ## Show
