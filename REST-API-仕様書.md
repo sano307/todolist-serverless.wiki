@@ -46,7 +46,7 @@ curl -H "Authorization: ${ID_TOKEN}" \
 
 ```shell
 curl -H "Authorization: ${ID_TOKEN}" \
--X GET 'https://7gcqy3zahj.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
+-X GET 'https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
 ```
 
 - Response
@@ -69,13 +69,14 @@ curl -H "Authorization: ${ID_TOKEN}" \
 ```shell
 curl -H "Authorization: ${ID_TOKEN}" \
 -d '{"content":"chest/shoulder"}' \
--X PATCH 'https://7gcqy3zahj.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
+-X PATCH 'https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
 ```
 
-## Delete
+## Destory
 
 - Request
 
 ```shell
-
+curl -H "Authorization: ${ID_TOKEN}" \
+-X DELETE 'https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
 ```
