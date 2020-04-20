@@ -39,3 +39,25 @@ curl -H "Authorization: ${ID_TOKEN}" \
 -d '{"title":"fitness", "content":"back/leg"}' \
 -X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists
 ```
+
+## Show
+
+- Request
+
+```shell
+curl -H "Authorization: ${ID_TOKEN}" \
+-X GET 'https://7gcqy3zahj.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
+```
+
+- Response
+
+```json
+{
+  "content": "back/leg",
+  "createdAt": 1587397379313,
+  "todoId": "19858032-a05a-4951-aea4-f38d5d752997",
+  "userId": "6dd25aab-62da-4e8a-a617-a393358a6a9d",
+  "updatedAt": 1587397379313,
+  "title": "fitness"
+}
+```
