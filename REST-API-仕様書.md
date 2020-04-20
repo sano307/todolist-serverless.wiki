@@ -16,6 +16,9 @@ curl -H "Authorization: ${ID_TOKEN}" \
 -X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists
 ```
 
+- Response
+  - Code: 201
+
 ## Index
 
 - Request
@@ -26,6 +29,7 @@ curl -H "Authorization: ${ID_TOKEN}" \
 ```
 
 - Response
+  - Code: 200
 
 ```json
 [
@@ -50,6 +54,7 @@ curl -H "Authorization: ${ID_TOKEN}" \
 ```
 
 - Response
+  - Code: 200
 
 ```json
 {
@@ -72,6 +77,9 @@ curl -H "Authorization: ${ID_TOKEN}" \
 -X PATCH 'https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
 ```
 
+- Response
+  - Code: 204
+
 ## Destroy
 
 - Request
@@ -80,3 +88,6 @@ curl -H "Authorization: ${ID_TOKEN}" \
 curl -H "Authorization: ${ID_TOKEN}" \
 -X DELETE 'https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
 ```
+
+- Response
+  - Code: 200
