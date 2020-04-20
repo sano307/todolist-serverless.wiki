@@ -5,3 +5,37 @@
 | Show | /todolists/:todoId | GET | 特定な TODO 検索 |
 | Update | /todolists/:todoId | PATCH | 特定な TODO 更新 |
 | Destroy | /todolists/:todoId | DELETE | 特定な TODO 削除 | 
+
+## Index
+
+- Request
+
+```shell
+curl -H "Authorization: ${ID_TOKEN}" \
+-X GET 'https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists'
+```
+
+- Response
+
+```json
+[
+  {
+    "content": "back/leg",
+    "createdAt": 1587397379313,
+    "todoId": "19858032-a05a-4951-aea4-f38d5d752997",
+    "userId": "6dd25aab-62da-4e8a-a617-a393358a6a9d",
+    "updatedAt": 1587397379313,
+    "title": "fitness"
+  }
+]
+```
+
+## Create
+
+- Request
+
+```shell
+curl -H "Authorization: ${ID_TOKEN}" \
+-d '{"title":"fitness", "content":"back/leg"}' \
+-X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists
+```
