@@ -67,7 +67,9 @@ curl -H "Authorization: ${ID_TOKEN}" \
 - Request
 
 ```shell
-
+curl -H "Authorization: ${ID_TOKEN}" \
+-d '{"content":"chest/shoulder"}' \
+-X PATCH 'https://7gcqy3zahj.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
 ```
 
 ## Delete
