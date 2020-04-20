@@ -61,3 +61,19 @@ curl -H "Authorization: ${ID_TOKEN}" \
   "title": "fitness"
 }
 ```
+
+## Update
+
+- Request
+
+```shell
+
+```
+
+## Delete
+
+- Request
+
+```shell
+
+```
