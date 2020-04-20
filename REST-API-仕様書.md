@@ -72,7 +72,7 @@ curl -H "Authorization: ${ID_TOKEN}" \
 -X PATCH 'https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/todolists/19858032-a05a-4951-aea4-f38d5d752997'
 ```
 
-## Destory
+## Destroy
 
 - Request
 
