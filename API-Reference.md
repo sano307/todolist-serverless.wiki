@@ -40,6 +40,11 @@ curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
 ```
 
 - Response
+  - 環境変数に登録してください。
+
+  ```shell
+  $ export ID_TOKEN=yyyyyyyyyy
+  ```
 
 ```json
 {
