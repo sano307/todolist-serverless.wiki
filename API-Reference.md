@@ -1,8 +1,8 @@
 | Name | Path | HTTP Verb | Purpose |
 | --- | --- | --- | --- |
-| Registration | /signup | POST | |
-| Confirmation | /confirm_signup | POST | |
-| Authorization | /auth | POST | |
+| Registration | /signup | POST | ユーザー作成 |
+| Confirmation | /confirm_signup | POST | ユーザー確認 |
+| Authorization | /auth | POST | ユーザー認証 |
 | Create | /todolists | POST | 特定な TODO 登録 |
 | Index | /todolists | GET | 全ての TODO 検索 |
 | Show | /todolists/:todoId | GET | 特定な TODO 検索 |
