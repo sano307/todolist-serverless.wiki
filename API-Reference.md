@@ -21,7 +21,8 @@ curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
 
 ## Confirmation
 
-- `code` は記載したメールにてご確認ください。
+- `code` は記載したメールに送信されます。
+  - メール名は `Verify your new account` です。
 
 ```shell
 curl -d '{"email":"your@email","code":"000000"}' \
