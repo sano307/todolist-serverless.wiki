@@ -2,7 +2,7 @@
 | --- | --- | --- | --- |
 | Registration | /signup | POST | ユーザー作成 |
 | Confirmation | /confirm_signup | POST | ユーザー確認 |
-| Authorization | /auth | POST | ユーザー認証 |
+| Authentication | /auth | POST | ユーザー認証 |
 | Create | /todolists | POST | 特定な TODO 登録 |
 | Index | /todolists | GET | 全ての TODO 検索 |
 | Show | /todolists/:todoId | GET | 特定な TODO 検索 |
@@ -32,7 +32,7 @@ curl -d '{"email":"your@email","code":"000000"}' \
 - Response
   - Code: 200
 
-## Authorization
+## Authentication
 
 ```shell
 curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
