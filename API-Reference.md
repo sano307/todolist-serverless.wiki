@@ -3,7 +3,6 @@
 | Registration | /signup | POST | |
 | Confirmation | /confirm_signup | POST | |
 | Authorization | /auth | POST | |
-| Login | /signin | GET | |
 | Create | /todolists | POST | 特定な TODO 登録 |
 | Index | /todolists | GET | 全ての TODO 検索 |
 | Show | /todolists/:todoId | GET | 特定な TODO 検索 |
