@@ -7,7 +7,42 @@
 | Index | /todolists | GET | 全ての TODO 検索 |
 | Show | /todolists/:todoId | GET | 特定な TODO 検索 |
 | Update | /todolists/:todoId | PATCH | 特定な TODO 更新 |
-| Destroy | /todolists/:todoId | DELETE | 特定な TODO 削除 | 
+| Destroy | /todolists/:todoId | DELETE | 特定な TODO 削除 |
+
+## Registration
+
+```shell
+curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
+-X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/signup
+```
+
+- Response
+  - Code: 200
+
+## Confirmation
+
+```shell
+curl -d '{"email":"your@email","code":"000000"}' \
+-X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/confirm_signup
+```
+
+- Response
+  - Code: 200
+
+## Authorization
+
+```shell
+curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
+-X POST https://kl5r9wr9tf.execute-api.ap-northeast-1.amazonaws.com/prod/auth
+```
+
+- Response
+
+```json
+{
+  "idToken": "yyyyyyyyyy"
+}
+```
 
 ## Create
 
