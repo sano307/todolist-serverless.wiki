@@ -21,6 +21,8 @@ curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
 
 ## Confirmation
 
+- `code` は記載したメールにてご確認ください。
+
 ```shell
 curl -d '{"email":"your@email","code":"000000"}' \
 -X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/confirm_signup
