@@ -36,7 +36,7 @@ curl -d '{"email":"your@email","code":"000000"}' \
 
 ```shell
 curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
--X POST https://kl5r9wr9tf.execute-api.ap-northeast-1.amazonaws.com/prod/auth
+-X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/auth
 ```
 
 - Response
