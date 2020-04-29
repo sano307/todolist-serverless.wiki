@@ -9,7 +9,7 @@
 | Update | /todolists/:todoId | PATCH | 特定な TODO 更新 |
 | Destroy | /todolists/:todoId | DELETE | 特定な TODO 削除 |
 
-## Client ID
+## Cognito クライアント登録
 
 - Cognito →　ユーザープールの管理　→　ユーザープール　→　クライアント　→　アプリクライアントの追加
   - 「アプリクライアント名」は適当に設定してください。
@@ -26,7 +26,8 @@ export CLIENT_ID=5ma31tppl2v2641mlp9q2jsa6q
 ## Registration
 
 ```shell
-curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
+curl -H "Client-ID: ${CLIENT_ID}" \
+-d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
 -X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/signup
 ```
 
@@ -39,7 +40,8 @@ curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
   - メール名は `Verify your new account` です。
 
 ```shell
-curl -d '{"email":"your@email","code":"000000"}' \
+curl -H "Client-ID: ${CLIENT_ID}" \
+-d '{"email":"your@email","code":"000000"}' \
 -X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/confirm_signup
 ```
 
@@ -49,7 +51,8 @@ curl -d '{"email":"your@email","code":"000000"}' \
 ## Authentication
 
 ```shell
-curl -d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
+curl -H "Client-ID: ${CLIENT_ID}" \
+-d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
 -X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/auth
 ```
 
