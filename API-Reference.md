@@ -27,7 +27,7 @@ export CLIENT_ID=5ma31tppl2v2641mlp9q2jsa6q
 
 ```shell
 curl -H "Client-ID: ${CLIENT_ID}" \
--d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
+-d '{"email":"your@email.com","password":"Abcd2020!!"}' \
 -X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/signup
 ```
 
@@ -52,7 +52,7 @@ curl -H "Client-ID: ${CLIENT_ID}" \
 
 ```shell
 curl -H "Client-ID: ${CLIENT_ID}" \
--d '{"email":"your@email.com","password":"Abcdefgh!!"}' \
+-d '{"email":"your@email.com","password":"Abcd2020!!"}' \
 -X POST https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com/prod/auth
 ```
 
